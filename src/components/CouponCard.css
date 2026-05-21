@@ -1,0 +1,21 @@
+.coupon-card {
+  border: 1px solid #d1d5db;
+
+  padding: 14px;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 12px;
+}
+
+.coupon-code {
+  font-weight: bold;
+}
+
+.coupon-text {
+  color: #6b7280;
+  font-size: 13px;
+}
